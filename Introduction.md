@@ -2,7 +2,9 @@
 
 ## Background
 
-The oc3d standard is a product of my ongoing effort to model all of SimCity 4 in a printable scale format. The project has since grown to encompass pre-SimCity 4, as well as custom builds and less-known real-life locations. The anticipated output of this project necessitates a standard format. After multiple iterations, I believe I have arrived at an optimally efficient and robust design.
+The oc3d standard is a product of my ongoing effort to model all of SimCity 4 in a printable scale format. That project has since grown to encompass pre-SimCity 4, as well as custom builds and real-life locations. The anticipated output necessitates a standard format, which does not yet exist in a widely-adopted form. This standard aims to fill that void, by encompassing a standard set of measurements, components, and practices.
+
+### Illustrated history (April 2023 - present)
 
 [<img src="https://github.com/d0lfyn/opencity3d/assets/13762069/1fd0c2da-cb77-4f40-a0b6-7c255bb0cb24" width="256"/>](https://github.com/d0lfyn/opencity3d/assets/13762069/1fd0c2da-cb77-4f40-a0b6-7c255bb0cb24)
 *Tall and narrow grid and adapters. 1:1 physical grid to game grid.*
