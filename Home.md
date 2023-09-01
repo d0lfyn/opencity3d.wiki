@@ -4,10 +4,10 @@ The oc3d project is open-source and community-driven. Anyone can contribute to t
 
 The wiki contains the following sections:
 
-- Home: A brief overview of the project's motivation, vision and scope.
-- Standards: The core specifications of the oc3d standard, including data formats, metadata, quality criteria, and best practices.
+- Introduction: A brief overview of the project's motivation, vision and scope.
+- Standards: The core specifications of the oc3d standard, including print formats, metadata, quality criteria, and best practices.
 - Gallery: A showcase of city models that employ the oc3d standard, including city and maker bios.
 - Resources: A collection of useful tools, libraries, datasets, tutorials and references for city modeling and 3D printing.
 - Community: A guide on how to get involved in the project, join the discussion, contribute code or content, or request support.
 
-We hope you find this wiki helpful and informative. If you have any questions or suggestions, please feel free to contact us or open an issue on GitHub. Thank you for your interest and participation in the oc3d project!
+I hope you find this wiki helpful and informative. If you have any questions or suggestions, please feel free to contact me or open an issue on GitHub. Thank you for your interest and participation in the oc3d project!
