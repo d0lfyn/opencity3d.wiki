@@ -1,3 +1,5 @@
+![banner](https://github.com/d0lfyn/opencity3d/assets/13762069/6fcdd2ed-70bd-4660-a12a-62e7dd8be9df)
+
 Welcome to the GitHub wiki for the opencity3d (oc3d) project! This project provides a standard for creating, sharing, and printing modular 3D models of urban environments. The goal is to facilitate reuse and interoperability of designs, enable collaboration and exchange, and bring concepts into reality.
 
 The oc3d project is open-source and community-driven. Anyone can adopt the standards, contribute to their development, propose new features, report issues, or provide feedback. The project also welcomes contributions of tools and resources that support the creation and printing of modular city models. Community creations can be submitted to the resources gallery.
