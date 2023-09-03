@@ -25,7 +25,7 @@ For SLA printing:
 
 ## Tutorials
 
-- How to use the oc3d standard (with pictures)
+- [How to use the oc3d standard (illustrated guide)](https://github.com/d0lfyn/opencity3d/wiki/How-to-use-the-oc3d-standard-(illustrated-guide))
 - How the oc3d standard is used at Pixel Perfect Minis
 
 ## Gallery
