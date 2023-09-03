@@ -41,9 +41,9 @@ Prepare each file for 3d printing in your choice of slicer software. Depending o
 
 [<img src="https://github.com/d0lfyn/opencity3d/assets/13762069/c3ee73cc-01e3-4ba9-a39f-506f36657c8f" width="256"/>](https://github.com/d0lfyn/opencity3d/assets/13762069/c3ee73cc-01e3-4ba9-a39f-506f36657c8f)
 
-[<img src="https://github.com/d0lfyn/opencity3d/assets/13762069/11060e0a-9b6e-44bc-9520-930f17208d83" width="256"/>](https://github.com/d0lfyn/opencity3d/assets/13762069/11060e0a-9b6e-44bc-9520-930f17208d83)
+[<img src="https://github.com/d0lfyn/opencity3d/assets/13762069/1cc3c83f-213e-445e-a0bc-943c3bacdcef" width="256"/>](https://github.com/d0lfyn/opencity3d/assets/13762069/1cc3c83f-213e-445e-a0bc-943c3bacdcef)
 
-To save resources in your experiments, it is recommended to begin by correcting tolerances on adapters, and thence grids. Re-printing a design can be costly, and efforts have been made to obviate that avenue of experimentation. Efforts have also been made to make all connectors printable without supports. (E.g. adapters can be printed upside-down.)
+To save resources in your experiments and to ensure compatibility with other people's work, it is best practice to only ever change tolerances on adapters, never designs nor grids.
 
 ## Printing
 
@@ -52,4 +52,6 @@ The following considerations pertain to printing buildings:
 - Extended cantilevers require supports
 - Supports leave cosmetic imperfections and dimensional inaccuracies
 
-Printing practices can be shared in the opencity3d GitHub Discussions. (I personally print flat on my build plate with no supports whatsoever. This is facilitated by flexible build plates.)
+In light of these considerations, efforts have been made to make all connectors printable without supports/brims. Adapters can be printed upside-down.
+
+Printing practices can be shared in the opencity3d GitHub Discussions. (E.g. I personally print flat on my build plate with no supports whatsoever. This is facilitated by flexible build plates.)
