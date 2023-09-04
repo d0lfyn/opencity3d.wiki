@@ -65,3 +65,5 @@ Printing practices can be shared in the opencity3d GitHub Discussions. (E.g. I p
 ## Assembling
 
 The adapter can be secured over top of the design/base. The adapter assembly is now ready to be placed on the grid. For best results, ensure that the adapter tolerances suffice to secure everything in place, and that the grid size you have chosen is wide enough not to tip.
+
+[<img src="https://github.com/d0lfyn/opencity3d/assets/13762069/22dc3150-f695-4780-9e01-fddd789613da" width="256"/>](https://github.com/d0lfyn/opencity3d/assets/13762069/22dc3150-f695-4780-9e01-fddd789613da)
