@@ -31,10 +31,6 @@ Prepare the file for 3d printing in your choice of slicer software. Printer conf
 
 [<img src="https://github.com/d0lfyn/opencity3d/assets/13762069/24770dbd-636c-44bb-8a3f-75002258d040" width="256"/>](https://github.com/d0lfyn/opencity3d/assets/13762069/24770dbd-636c-44bb-8a3f-75002258d040)
 
-[<img src="https://github.com/d0lfyn/opencity3d/assets/13762069/c3ee73cc-01e3-4ba9-a39f-506f36657c8f" width="256"/>](https://github.com/d0lfyn/opencity3d/assets/13762069/c3ee73cc-01e3-4ba9-a39f-506f36657c8f)
-
-[<img src="https://github.com/d0lfyn/opencity3d/assets/13762069/1cc3c83f-213e-445e-a0bc-943c3bacdcef" width="256"/>](https://github.com/d0lfyn/opencity3d/assets/13762069/1cc3c83f-213e-445e-a0bc-943c3bacdcef)
-
 To save resources in your experiments and to ensure compatibility with other people's work, it is best practice not to change tolerances on bases.
 
 ## Printing
