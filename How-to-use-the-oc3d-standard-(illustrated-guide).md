@@ -46,10 +46,6 @@ Printing practices can be shared in the opencity3d GitHub Discussions. (E.g. I p
 
 [<img src="https://github.com/d0lfyn/opencity3d/assets/13762069/9cb419be-769b-4281-9e9e-d2a71597e745" width="256"/>](https://github.com/d0lfyn/opencity3d/assets/13762069/9cb419be-769b-4281-9e9e-d2a71597e745)
 
-[<img src="https://github.com/d0lfyn/opencity3d/assets/13762069/d66a45b1-33f9-4aad-9400-cdd304364362" width="256"/>](https://github.com/d0lfyn/opencity3d/assets/13762069/d66a45b1-33f9-4aad-9400-cdd304364362)
-
-[<img src="https://github.com/d0lfyn/opencity3d/assets/13762069/11cca7a1-3931-451a-b465-d3b85a759653" width="256"/>](https://github.com/d0lfyn/opencity3d/assets/13762069/11cca7a1-3931-451a-b465-d3b85a759653)
-
 ## Assembling
 
 An OC3D adapter can be secured over top of the design/base. The adapter assembly is now ready to be placed on an OC3D grid. Currently, OC3D adapters and grids must be purchased from Pixel Perfect Minis. They are manufactured to a standard tolerance, thereby facilitating exchange and interoperation of designs.
